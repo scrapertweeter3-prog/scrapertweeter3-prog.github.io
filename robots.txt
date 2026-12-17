@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://scrapertweeter3-prog.github.io/vaultline-calc/sitemap.xml
